@@ -5,6 +5,7 @@ import platform
 from rich.console import Console
 from colorama import Fore, Back, Style, init
 import ctypes
+import getpass     
 crds = Style.BRIGHT + Fore.RED + "Made by purpleguy https://github.com/Purplebb46" + Style.RESET_ALL + Style.RESET_ALL
 
 nzw = Style.BRIGHT + Fore.MAGENTA + os.getlogin() + Style.RESET_ALL
