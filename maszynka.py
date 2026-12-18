@@ -3,7 +3,8 @@ import time
 import subprocess
 import platform
 from rich.console import Console
-crds = "Made by purpleguy https://github.com/Purplebb46"
+from colorama import Fore, Back, Style, init
+crds = Style.BRIGHT + Fore.RED + "Made by purpleguy https://github.com/Purplebb46" + Style.RESET_ALL
 
 nzw = os.getlogin()
 
@@ -37,7 +38,8 @@ while True:
     print("6. info")
     print("7. lista komend")
     print("8. Ustawienia")
-    print("9. Wyjście")
+    print("9. muza")
+    print("10. Wyjście")
 
     wyb = input(">")
 
@@ -75,6 +77,12 @@ while True:
             subprocess.run(["powershell", "-Command", "Remove-Item \"$env:APPDATA\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\maszynka.lnk\" -ErrorAction SilentlyContinue"])
             input("\nklikni enter aby kontynuować")
     elif wyb == "9":
+       inw = input("piekna muzyka (T/N): ")
+       if inw == "T":
+           os.startfile("spotify:track:5P2d7ZaYiwUaMXfjoZfyH3")
+
+                
+    elif wyb == "10":
         break
     elif wyb == "fastfetch":
         print("     ", platform.node())
