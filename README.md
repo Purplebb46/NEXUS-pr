@@ -19,7 +19,7 @@ A simple Python terminal launcher for Windows.
 bash
 pip install rich
 python maszynka.py
-```
+
 
 ## Author
 [purpleguy](https://github.com/Purplebb46)
