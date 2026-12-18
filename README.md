@@ -17,7 +17,7 @@ A simple Python terminal launcher for Windows.
 ## Run
 
 bash
-pip install rich
+pip install rich,colorama
 python maszynka.py
 
 
