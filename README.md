@@ -12,7 +12,7 @@ A simple Python terminal launcher for Windows.
 ## Requirements
  Windows 10/11
  Python 3
- Rich
+ Rich,colorama
 
 ## Run
 
