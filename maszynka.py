@@ -41,7 +41,7 @@ while True:
     print("2. Discord")
     print("3. Spotify")
     print("4. YouTube")
-    print("5. Przeglądarka (może nie działać!)")
+    print("5. Przeglądarka")
     print("6. info")
     print("7. lista komend")
     print("8. Ustawienia")
